@@ -20,9 +20,9 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Martes 11: 
-* ¿Qué hicimos?
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Finalizo la carga de codigo de Compresor en Equipo
+* ¿Qué vamos a hacer en los próximos días? Iniciar con la carga de Motor en Equipo.
+* ¿Algo impide que realicemos la tarea? No, por el momento.
 
 Jueves 13: 
 * ¿Qué hicimos?. Se agrego Motor a Equipo.
