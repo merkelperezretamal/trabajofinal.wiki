@@ -25,9 +25,9 @@ Martes 11:
 * ¿Algo impide que realicemos la tarea? 
 
 Jueves 13: 
-* ¿Qué hicimos?.
-* ¿Qué vamos a hacer en los próximos días?
-* ¿Algo impide que realicemos la tarea? ...
+* ¿Qué hicimos?. Se agrego Motor a Equipo.
+* ¿Qué vamos a hacer en los próximos días? Desarrollar el codigo sobre Motor.
+* ¿Algo impide que realicemos la tarea? Si, Cuando creas un motor te sale "String" en vez de "Tag" y cuando pones borrar motor te sale como que no tenes motores por más que en el equipo diga que si.
 
 Martes 18: 
 * ¿Qué hicimos? 
