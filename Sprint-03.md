@@ -27,12 +27,12 @@ Martes 11:
 Jueves 13: 
 * ¿Qué hicimos?. Se agrego Motor a Equipo.
 * ¿Qué vamos a hacer en los próximos días? Desarrollar el codigo sobre Motor.
-* ¿Algo impide que realicemos la tarea? Si, Cuando creas un motor te sale "String" en vez de "Tag" y cuando pones borrar motor te sale como que no tenes motores por más que en el equipo diga que si.
+* ¿Algo impide que realicemos la tarea? Si, errores de codigo al intentar borrar motor luego de la carga.
 
 Martes 18: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Se quitaron detalles / atributos de la lista de Equipos y se dejo solo la denominacion
+* ¿Qué vamos a hacer en los próximos días? Resolver codigo de la carga diaria
+* ¿Algo impide que realicemos la tarea? No por el momento
 
 Jueves 20: 
 * ¿Qué hicimos? 
