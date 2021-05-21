@@ -6,17 +6,16 @@ Finalización del sprint: 21/05/2021
 
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
-## Milestone (Sprint 03) ##
-* Metodo para calculo de porcentaje de disponibilidad. 
+## Milestone (Sprint 03) ## 
 * ISSUE #16: Alta Compresor 
 * ISSUE #17: Baja Compresor 
 * ISSUE #18: Modificación Compresor 
 * ISSUE #21: Alta Motor
 * ISSUE #22: Baja Motor 
 * ISSUE #23: Modificación Motor 
-* ISSUE #06: Alta Planta
-* ISSUE #07: Baja Planta 
-* ISSUE #08: Modificacion Planta 
+* ISSUE #45: Alta Carga Diaria
+* ISSUE #46: Baja Carga Diaria 
+* ISSUE #47: Modificacion Carga Diaria 
 
 ## Scrums diarios ##
 Martes 11: 
@@ -30,14 +29,14 @@ Jueves 13:
 * ¿Algo impide que realicemos la tarea? Si, errores de codigo al intentar borrar motor luego de la carga.
 
 Martes 18: 
-* ¿Qué hicimos? Se quitaron detalles / atributos de la lista de Equipos y se dejo solo la denominacion
-* ¿Qué vamos a hacer en los próximos días? Resolver codigo de la carga diaria
-* ¿Algo impide que realicemos la tarea? No por el momento
+* ¿Qué hicimos? Se quitaron detalles / atributos de la lista de Equipos y se dejo solo la denominacion.
+* ¿Qué vamos a hacer en los próximos días? Resolver codigo de la carga diaria.
+* ¿Algo impide que realicemos la tarea? No por el momento.
 
 Jueves 20: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? ...
+* ¿Qué hicimos? Agregamos clase de Carga Diaria con su funcionamiento con las demas clases
+* ¿Qué vamos a hacer en los próximos días? Corregir layout de la creacion de compresor, motor y carga diaria.
+* ¿Algo impide que realicemos la tarea? No por el momento.
 
 
 ## Retrospectiva ##
