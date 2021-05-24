@@ -7,6 +7,9 @@ Finalización del sprint: 21/05/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Milestone (Sprint 03) ## 
+* ISSUE #6: Alta Planta 
+* ISSUE #7: Baja Planta
+* ISSUE #8: Modificacion Planta
 * ISSUE #16: Alta Compresor 
 * ISSUE #17: Baja Compresor 
 * ISSUE #18: Modificación Compresor 
