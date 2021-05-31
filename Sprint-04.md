@@ -19,14 +19,14 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Martes 25: 
-* ¿Qué hicimos? Creamos la clase Tarea.
-* ¿Qué vamos a hacer en los próximos días? Agregar porcentaje disponibilidad a Equipo. Resolver archivos gitignore.
-* ¿Algo impide que realicemos la tarea? Error al querer eliminar un objeto equipo (inconsistencia entre las keys). 
+* ¿Qué hicimos? Cerramos las issues de planta.
+* ¿Qué vamos a hacer en los próximos días? Iniciar con las issues de tarea.
+* ¿Algo impide que realicemos la tarea? No por el momento.
 
 Jueves 27: 
-* ¿Qué hicimos?. Se agrego Motor a Equipo.
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Creamos la clase Tarea.
+* ¿Qué vamos a hacer en los próximos días? Agregar porcentaje disponibilidad a Equipo. Resolver archivos gitignore.
+* ¿Algo impide que realicemos la tarea? Error al querer eliminar un objeto equipo (inconsistencia entre las keys).
 
 Martes 1: 
 * ¿Qué hicimos? 
