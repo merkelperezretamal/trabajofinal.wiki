@@ -29,9 +29,9 @@ Jueves 27:
 * ¿Algo impide que realicemos la tarea? Error al querer eliminar un objeto equipo (inconsistencia entre las keys).
 
 Martes 1: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Resolvimos archivo gitignore.
+* ¿Qué vamos a hacer en los próximos días? Resolver error al querer eliminar un objeto equipo.
+* ¿Algo impide que realicemos la tarea? No por el momento.
 
 Jueves 3: 
 * ¿Qué hicimos? 
