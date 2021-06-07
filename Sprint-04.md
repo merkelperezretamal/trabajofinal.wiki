@@ -44,5 +44,7 @@ Realizamos la ISSUE #6, ISSUE #7 y ISSUE #8 y su integración en cuanto al progr
 ## Retrospectiva ##
 ### Bien ###
 En cuanto al codigo, como en los sprints anteriores, tuvimos un buen ritmo. Esto nos deja un proyecto bastante avanzado en cuanto a las espectativas.
+### A mejorar ###
+Volverle a dedicar el tiempo que le dedicamos en los sprints anteriores.
 ### Problemas ###
 Desconocimiento de determinadas pautas de git que nos hacen perder mucho tiempo. Lo que nos llevó a no poder completar todas las ISSUES planificadas para este sprint.
