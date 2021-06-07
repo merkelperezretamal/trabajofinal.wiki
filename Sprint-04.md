@@ -29,19 +29,20 @@ Jueves 27:
 * ¿Algo impide que realicemos la tarea? Error al querer eliminar un objeto equipo (inconsistencia entre las keys).
 
 Martes 1: 
-* ¿Qué hicimos? Resolvimos archivo gitignore.
-* ¿Qué vamos a hacer en los próximos días? Resolver error al querer eliminar un objeto equipo.
-* ¿Algo impide que realicemos la tarea? No por el momento.
+* ¿Qué hicimos? Intentamos resolver archivo gitignore.
+* ¿Qué vamos a hacer en los próximos días? Resolver  gitignore y error al querer eliminar un objeto equipo.
+* ¿Algo impide que realicemos la tarea? Fracaso en resolver el gitignore.
 
 Jueves 3: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Intentamos resolver archivo gitignore.
+* ¿Qué vamos a hacer en los próximos días? Resolver  gitignore y error al querer eliminar un objeto equipo.
+* ¿Algo impide que realicemos la tarea? Fracaso en resolver el gitignore.
 
+## Revision ##
+Realizamos la ISSUE #6, ISSUE #7 y ISSUE #8 y su integración en cuanto al programa en sí con las demás clases (Equipo, Compresor, Motor y CargaDiaria).
 
 ## Retrospectiva ##
 ### Bien ###
-
-### A mejorar ###
-
+En cuanto al codigo, como en los sprints anteriores, tuvimos un buen ritmo. Esto nos deja un proyecto bastante avanzado en cuanto a las espectativas.
 ### Problemas ###
+Desconocimiento de determinadas pautas de git que nos hacen perder mucho tiempo. Lo que nos llevó a no poder completar todas las ISSUES planificadas para este sprint.
