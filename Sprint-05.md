@@ -7,12 +7,12 @@ Finalización del sprint: 20/06/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Milestone (Sprint 05) ## 
-* ISSUE #32: Alta Mantenimiento
-* ISSUE #33: Baja Mantenimiento
-* ISSUE #34: Modificar Mantenimiento
 * ISSUE #39: Alta Tarea
 * ISSUE #40: Baja Tarea
 * ISSUE #41: Modificar Tarea
+* ISSUE #32: Alta Mantenimiento
+* ISSUE #33: Baja Mantenimiento
+* ISSUE #34: Modificar Mantenimiento
 
 ## Scrums diarios ##
 Jueves 10: 
