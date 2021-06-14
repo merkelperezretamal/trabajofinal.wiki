@@ -16,9 +16,9 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Jueves 10: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Creamos la clase Tarea y su repositorio
+* ¿Qué vamos a hacer en los próximos días? Verificar y resolver conflictos de relaciones entre clases.
+* ¿Algo impide que realicemos la tarea? No.
 
 Martes 15: 
 * ¿Qué hicimos? 
