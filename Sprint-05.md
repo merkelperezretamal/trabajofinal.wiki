@@ -21,9 +21,9 @@ Jueves 10:
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 15: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Creamos la clase Mantenimiento, repositorio y enum.
+* ¿Qué vamos a hacer en los próximos días? Crear los metodos para borrar y administrar Tareas/Mantenimientos. Adicion fecha en Mantenimiento.
+* ¿Algo impide que realicemos la tarea? No.
 
 Jueves 17: 
 * ¿Qué hicimos? 
