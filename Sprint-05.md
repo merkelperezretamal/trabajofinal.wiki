@@ -25,22 +25,18 @@ Martes 15:
 * ¿Qué vamos a hacer en los próximos días? Crear los metodos para borrar y administrar Tareas/Mantenimientos. Adicion fecha en Mantenimiento.
 * ¿Algo impide que realicemos la tarea? No.
 
-Jueves 17: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
-
 Domingo 20: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Creamos los metodos para borrar y administrar Tareas/Mantenimientos. Agregamos fecha en Mantenimiento.
+* ¿Qué vamos a hacer en los próximos días? .
+* ¿Algo impide que realicemos la tarea? .
 
 ## Revision ##
-
+Realizamos la ISSUE #39, ISSUE #40, ISSUE #32 e ISSUE #33 y su integración en cuanto al programa en sí con las demás clases (Equipo, Compresor, Motor, Planta y CargaDiaria).
 
 ## Retrospectiva ##
 ### Bien ###
-
+En cuanto a la altura del año y sus responsabilidades avanzamos lo mejor que pudimos.
 ### A mejorar ###
-
+...
 ### Problemas ###
+No llegamos a completar las 6 Issues del sprint. Quedan 2 para el proximo.
