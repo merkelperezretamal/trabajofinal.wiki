@@ -15,8 +15,8 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Jueves 24: 
-* ¿Qué hicimos? Creamos los metodos para modificar tareas y mantenimiento. 
-* ¿Qué vamos a hacer en los próximos días? Verificar y resolver conflictos de relaciones entre clases.
+* ¿Qué hicimos? Creamos los métodos para modificar tareas y mantenimiento. 
+* ¿Qué vamos a hacer en los próximos días? Verificar y resolver conflictos de relaciones entre clases (cuando borramos algun objeto con objetos asociados).
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 29: 
