@@ -30,18 +30,16 @@ Jueves 01:
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 06:
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? .
-* ¿Algo impide que realicemos la tarea? .
+* ¿Qué hicimos? Creamos los metodos necesarios para modificar y cerrar Orden.
 
 ## Revision ##
-
-
+Realizamos la ISSUE #29, ISSUE #30, ISSUE #31, ISSUE #34 e ISSUE #41.
+Modificamos las ISSUE #8, ISSUE #13, ISSUE #16, ISSUE #17, ISSUE #18, ISSUE #22 e ISSUE #23 agregando campo Modificacion/variable booleanas y ediciones de los layout.
 
 ## Retrospectiva ##
-
 ### Bien ###
-
+En cuanto al codigo, como en los sprints anteriores, tuvimos un buen ritmo. Esto nos deja un proyecto bastante avanzado en cuanto a las espectativas.
 ### A mejorar ###
-
+Refactor del diseño (layouts, pestañas).
 ### Problemas ###
+Queda pendiente resolver el error que acusa JS.
