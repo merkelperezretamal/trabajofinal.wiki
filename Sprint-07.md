@@ -11,9 +11,9 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Jueves 8: 
-* ¿Qué hicimos?
-* ¿Qué vamos a hacer en los próximos días?
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Correcciones generales de diseño y asignaciones de responsabilidad de Orden a Motor y Compresor que antes eran de Equipo.
+* ¿Qué vamos a hacer en los próximos días? Definir la asignación del Mantenimiento para una Orden y ABM usuario.
+* ¿Algo impide que realicemos la tarea? No.
 
 Martes 13: 
 
