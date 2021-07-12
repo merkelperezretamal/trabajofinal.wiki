@@ -8,6 +8,9 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Milestone (Sprint 07) ## 
 * ISSUE #48: Técnica
+* ISSUE #1: Alta Usuario
+* ISSUE #2: Baja Usuario
+* ISSUE #3: Modificacion Usuario
 
 ## Scrums diarios ##
 Jueves 8: 
