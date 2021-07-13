@@ -19,8 +19,8 @@ Jueves 8:
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 13: 
-* ¿Qué hicimos? Agregamos un select para asignar un tipo de Mantenimiento a una Orden.
-* ¿Qué vamos a hacer en los próximos días? Resolver el problema de persistencia entre Mantenimiento y Orden.
+* ¿Qué hicimos? Agregamos un select para asignar un tipo de Mantenimiento a una Orden, se implemento apache shiro para el acceso al sistema.
+* ¿Qué vamos a hacer en los próximos días? Resolver el problema de persistencia entre Mantenimiento y Orden, problemas de acceso al sistema con la implementacion de shiro (usuario y contraseña)
 * ¿Algo impide que realicemos la tarea? Conflicto en shiro para la asignacion de usuario (roles).
 
 Jueves 15: 
