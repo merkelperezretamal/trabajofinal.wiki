@@ -21,10 +21,14 @@ Jueves 8:
 Martes 13: 
 * ¿Qué hicimos? Agregamos un select para asignar un tipo de Mantenimiento a una Orden, se implemento apache shiro para el acceso al sistema.
 * ¿Qué vamos a hacer en los próximos días? Resolver el problema de persistencia entre Mantenimiento y Orden, problemas de acceso al sistema con la implementacion de shiro (usuario y contraseña)
-* ¿Algo impide que realicemos la tarea? Conflicto en shiro para la asignacion de usuario (roles).
+* ¿Algo impide que realicemos la tarea? Conflicto en shiro para la asignacion de usuario / roles
 
 Jueves 15: 
+* ¿Qué hicimos? Se resolvieron los problemas de persistencia entre Mantenimiento y Orden.
+* ¿Qué vamos a hacer en los próximos días? Resolver conflicto para la asignacion de usuario.
+* ¿Algo impide que realicemos la tarea? No, por el momento.
 
+Conflicto en shiro para la asignacion de usuario segun roles. (pone detalles de eso)
 Martes 20:
 
 Jueves 22:
