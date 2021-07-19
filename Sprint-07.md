@@ -26,9 +26,8 @@ Martes 13:
 Jueves 15: 
 * ¿Qué hicimos? Se resolvieron los problemas de persistencia entre Mantenimiento y Orden.
 * ¿Qué vamos a hacer en los próximos días? Resolver conflicto para la asignacion de usuario.
-* ¿Algo impide que realicemos la tarea? No, por el momento.
+* ¿Algo impide que realicemos la tarea? 
 
-Conflicto en shiro para la asignacion de usuario segun roles. (pone detalles de eso)
 Martes 20:
 
 Jueves 22:
