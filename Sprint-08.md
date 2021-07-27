@@ -10,16 +10,17 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * ISSUE #1: Alta Usuario
 * ISSUE #2: Baja Usuario
 * ISSUE #3: Modificacion Usuario
+* ISSUE #48: Técnica
 
 ## Scrums diarios ##
 Jueves 29: 
-* ¿Qué hicimos?
-* ¿Qué vamos a hacer en los próximos días?
+* ¿Qué hicimos? Asignaciones de responsabilidad de Orden a Motor y Compresor que antes eran de Equipo
+* ¿Qué vamos a hacer en los próximos días? Definir la asignación del Mantenimiento para una Orden.
 * ¿Algo impide que realicemos la tarea?
 
 Martes 3: 
-* ¿Qué hicimos?
-* ¿Qué vamos a hacer en los próximos días?
+* ¿Qué hicimos? Agregamos un select para asignar un tipo de Mantenimiento a una Orden.
+* ¿Qué vamos a hacer en los próximos días? Resolver el problema de persistencia entre Mantenimiento y Orden.
 * ¿Algo impide que realicemos la tarea?
 
 Jueves 5: 
