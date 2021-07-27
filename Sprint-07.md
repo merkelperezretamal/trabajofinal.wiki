@@ -2,7 +2,7 @@ Reunión de planificación día: 06/07/2021, 19hs
 
 Inicio del sprint: 07/07/2021
 
-Finalización del sprint: 23/07/2021
+Finalización del sprint: 16/07/2021
 
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
@@ -14,29 +14,27 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Jueves 8: 
-* ¿Qué hicimos? Correcciones generales de diseño y asignaciones de responsabilidad de Orden a Motor y Compresor que antes eran de Equipo.
-* ¿Qué vamos a hacer en los próximos días? Definir la asignación del Mantenimiento para una Orden y ABM usuario.
+* ¿Qué hicimos? Correcciones generales de diseño.
+* ¿Qué vamos a hacer en los próximos días? ABM usuario.
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 13: 
-* ¿Qué hicimos? Agregamos un select para asignar un tipo de Mantenimiento a una Orden, se implemento apache shiro para el acceso al sistema.
-* ¿Qué vamos a hacer en los próximos días? Resolver el problema de persistencia entre Mantenimiento y Orden, problemas de acceso al sistema con la implementacion de shiro (usuario y contraseña)
+* ¿Qué hicimos? Se implemento apache shiro para el acceso al sistema.
+* ¿Qué vamos a hacer en los próximos días? Resolver problemas de acceso al sistema con la implementacion de shiro (usuario y contraseña)
 * ¿Algo impide que realicemos la tarea? Conflicto en shiro para la asignacion de usuario / roles
 
 Jueves 15: 
-* ¿Qué hicimos? Se resolvieron los problemas de persistencia entre Mantenimiento y Orden.
+* ¿Qué hicimos? .
 * ¿Qué vamos a hacer en los próximos días? Resolver conflicto para la asignacion de usuario.
 * ¿Algo impide que realicemos la tarea? 
 
-Martes 20:
-
-Jueves 22:
-
 ## Revision ##
+Hicimos un refactor del diseño, contemplado nuevas funcionalidades y estados entre clases / objetos existentes. Se definió el alcance global para los cambios respectivos respecto a otras ISSUES, generalizando/unificando reformas. Iniciamos la aplicación de apache shiro para el acceso al sistema web.
 
 ## Retrospectiva ##
 ### Bien ###
-
+Estuvimos investigando acerca de mejoras y rediseño con la idea de implementarlo en sprints futuros.
 ### A mejorar ###
-
+Los tiempos que nos llevan las tareas.
 ### Problemas ###
+La virtualidad nos generó problemas ya que no tuvimos la mejor conexión para este sprint.
