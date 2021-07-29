@@ -24,9 +24,9 @@ Martes 13:
 * ¿Algo impide que realicemos la tarea? Conflicto en shiro para la asignacion de usuario / roles
 
 Jueves 15: 
-* ¿Qué hicimos? .
+* ¿Qué hicimos? Configuracion modulo manifest y layout, agregacion de dependencias en el pom para ABM de usuario
 * ¿Qué vamos a hacer en los próximos días? Resolver conflicto para la asignacion de usuario.
-* ¿Algo impide que realicemos la tarea? 
+* ¿Algo impide que realicemos la tarea? Problemas con el login
 
 ## Revision ##
 Hicimos un refactor del diseño, contemplado nuevas funcionalidades y estados entre clases / objetos existentes. Se definió el alcance global para los cambios respectivos respecto a otras ISSUES, generalizando/unificando reformas. Iniciamos la aplicación de apache shiro para el acceso al sistema web.
