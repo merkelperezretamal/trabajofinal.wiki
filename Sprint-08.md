@@ -14,13 +14,13 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Jueves 29: 
-* ¿Qué hicimos? Asignaciones de responsabilidad de Orden a Motor y Compresor que antes eran de Equipo
-* ¿Qué vamos a hacer en los próximos días? Definir la asignación del Mantenimiento para una Orden.
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Asignaciones de responsabilidad de Orden a Motor y Compresor que antes eran de Equipo. Agregamos un select para asignar un tipo de Mantenimiento a una Orden.
+* ¿Qué vamos a hacer en los próximos días? Distinguir dentro del Repositorio de Mantenimiento el Mantenimiento a realizar (Compresor/Motor3500/Motor3600/etc).
+* ¿Algo impide que realicemos la tarea? No.
 
 Martes 3: 
-* ¿Qué hicimos? Agregamos un select para asignar un tipo de Mantenimiento a una Orden.
-* ¿Qué vamos a hacer en los próximos días? Resolver el problema de persistencia entre Mantenimiento y Orden.
+* ¿Qué hicimos? 
+* ¿Qué vamos a hacer en los próximos días?
 * ¿Algo impide que realicemos la tarea?
 
 Jueves 5: 
