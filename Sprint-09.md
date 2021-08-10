@@ -10,17 +10,21 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * ISSUE #1: Alta Usuario
 * ISSUE #2: Baja Usuario
 * ISSUE #3: Modificacion Usuario
-* ISSUE #48: Técnica
+* ISSUE #51: Técnica Motor
+> Reemplazar en Motor la variable modelo (String) por tipoModelo (enum).
 * ISSUE #49: Técnica Mantenimiento
+> Agregar en Mantenimiento enum en tipoMantenimiento para elegir el tipoModelo del Motor.
 > Filtrar tipos de Mantenimiento segun el Motor en Repositorio de Mantenimiento.
-> Agregar enum en tipoMantenimiento para elegir el modelo del Motor en Mantenimiento.
 * ISSUE #50: Técnica Carga Diaria
 > Reemplazar codigo por fecha, agregar horas y quitar caudal diario.
 > Simplificar los atributos visibles en la interface.
-* ISSUE #51: Técnica Motor
-> Reemplazar el tipo de variable Modelo en Motor por un Enum en Motor.
 
 ## Scrums diarios ##
+Martes 10: 
+* ¿Qué hicimos? 
+* ¿Qué vamos a hacer en los próximos días? Reemplazar en Motor la variable modelo (String) por tipoModelo (enum) y actualizar el paquete de Motor con respecto a esos cambios.
+* ¿Algo impide que realicemos la tarea? No.
+
 Jueves 12: 
 * ¿Qué hicimos? 
 * ¿Qué vamos a hacer en los próximos días? 
