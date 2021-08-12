@@ -21,7 +21,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios ##
 Martes 10: 
-* ¿Qué hicimos? 
+* ¿Qué hicimos? Implementacion de Issue Técnica #50 (Carga Diaria), la cual modifica nuevas vistas para los layouts de carga y listado. Simplificación en el nombre de atributos mediante el uso de anotaciones.
 * ¿Qué vamos a hacer en los próximos días? Reemplazar en Motor la variable modelo (String) por tipoModelo (enum) y actualizar el paquete de Motor con respecto a esos cambios. Modificar el ETipoMantenimiento y el método nuevaOrden de Motor para los nuevos modelos de Motor.
 * ¿Algo impide que realicemos la tarea? No.
 
