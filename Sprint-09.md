@@ -26,9 +26,9 @@ Martes 10:
 * ¿Algo impide que realicemos la tarea? No.
 
 Jueves 12: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Reemplazamos en Motor la variable modelo (String) por tipoModelo (enum) y actualizamos el paquete de Motor con respecto a esos cambios. Modificamos el ETipoMantenimiento y el método nuevaOrden de Motor para los nuevos modelos de Motor.
+* ¿Qué vamos a hacer en los próximos días? Vamos a filtrar tipos de Mantenimiento según el Motor/Compresor en Repositorio de Mantenimiento.
+* ¿Algo impide que realicemos la tarea? No
 
 Martes 17: 
 * ¿Qué hicimos? 
