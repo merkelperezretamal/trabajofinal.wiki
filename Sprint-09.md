@@ -12,12 +12,15 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * ISSUE #3: Modificación Usuario
 * ISSUE #51: Técnica Motor
 > Reemplazar en Motor la variable modelo (String) por tipoModelo (enum).
+> En la vista de ordenes (layout ppal) agregar Horas y sacar motor / compresor.
 * ISSUE #49: Técnica Mantenimiento
 > Agregar en Mantenimiento enum en tipoMantenimiento para elegir el tipoModelo del Motor.
 > Filtrar tipos de Mantenimiento según el Motor en Repositorio de Mantenimiento.
 * ISSUE #50: Técnica Carga Diaria
 > Reemplazar código por fecha, agregar horas y quitar caudal diario.
 > Simplificar los atributos visibles en la interface.
+* ISSUE #52: Técnica Compresor
+> En la vista de ordenes (layout ppal) agregar Horas y sacar motor / compresor.
 
 ## Scrums diarios ##
 Martes 10: 
@@ -31,9 +34,9 @@ Jueves 12:
 * ¿Algo impide que realicemos la tarea? No
 
 Martes 17: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Intentamos filtrar tipos de Mantenimiento segun el Motor/Compresor en Repositorio Mantenimiento pero no lo pudimos resolver.
+* ¿Qué vamos a hacer en los próximos días? En Motor y Compresor modificar la vista de ordenes e intentar resolver el punto anterior.
+* ¿Algo impide que realicemos la tarea? Si, no podemos resolver las querys.
 
 Jueves 19: 
 * ¿Qué hicimos?
