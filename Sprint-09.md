@@ -12,7 +12,6 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * ISSUE #3: Modificación Usuario
 * ISSUE #51: Técnica Motor
 > Reemplazar en Motor la variable modelo (String) por tipoModelo (enum).
-> En la vista de ordenes (layout ppal) agregar Horas y sacar motor / compresor.
 * ISSUE #49: Técnica Mantenimiento
 > Agregar en Mantenimiento enum en tipoMantenimiento para elegir el tipoModelo del Motor.
 > Filtrar tipos de Mantenimiento según el Motor en Repositorio de Mantenimiento.
@@ -46,10 +45,11 @@ Jueves 19:
 * ¿Algo impide que realicemos la tarea? Se detectan trabas a la hora de implementar los querys de filtrado. Referenciamos sobre modelos anteriores pero no logramos que funcione.  
 
 ## Revision ##
-
+Avanzamos sobre el re-diseño de las clases principales del proyecto, tales como Motor / Compresor / Equipo. 
 ## Retrospectiva ##
 ### Bien ###
-
+Mantuvimos las buenas practicas de trabajo grupales con respecto al re-diseño de un problema que se presentó, dividiendo tareas y objetivos. 
 ### A mejorar ###
-
+Horas de dedicación al proyecto. Compromiso en puntos que deben resolverse urgente. 
 ### Problemas ###
+Se retrasa la finalización de las ISSUES: ISSUE #1, ISSUE #2 e ISSUE #3.
