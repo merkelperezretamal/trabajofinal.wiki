@@ -50,6 +50,6 @@ Avanzamos sobre el re-diseño de las clases principales del proyecto, tales como
 ### Bien ###
 Mantuvimos las buenas practicas de trabajo grupales con respecto al re-diseño de un problema que se presentó, dividiendo tareas y objetivos. 
 ### A mejorar ###
-Horas de dedicación al proyecto. Compromiso en puntos que deben resolverse urgente. 
+Horas de dedicación al proyecto. Compromiso en puntos que deben resolverse a la brevedad. 
 ### Problemas ###
 Se retrasa la finalización de las ISSUES: ISSUE #1, ISSUE #2, ISSUE #3 e ISSUE #49. 
