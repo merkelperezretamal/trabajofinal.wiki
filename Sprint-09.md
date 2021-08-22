@@ -21,6 +21,8 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 > Simplificar los atributos visibles en la interface.
 * ISSUE #52: Técnica Compresor
 > En la vista de ordenes (layout ppal) agregar Horas y sacar motor / compresor.
+* ISSUE #53: Técnica Orden
+> En la vista de ordenes (layout ppal) ocultar Motor y Compresor. Agregado de Metodo para retornar al punto anterior luego de realizar una carga. 
 
 ## Scrums diarios ##
 Martes 10: 
