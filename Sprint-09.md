@@ -40,7 +40,7 @@ Martes 17:
 * ¿Algo impide que realicemos la tarea? Si, no podemos resolver las querys.
 
 Jueves 19: 
-* ¿Qué hicimos? Se modifican las vistas de ordenes dentro de Motor y Comrpesor. Agregado de Metodo para retornar al punto anterior luego de cargar una orden. Refacftor de Carga diaria para una vista mas precisa del Layout. 
+* ¿Qué hicimos? Se modifican las vistas de ordenes dentro de Motor y Comrpesor. Agregado de Metodo para retornar al punto anterior luego de cargar una orden. Refactor de Carga Diaria para una vista mas precisa del Layout. 
 * ¿Qué vamos a hacer en los próximos días? Intentamos filtrar tipos de Mantenimiento segun el Motor/Compresor en Repositorio Mantenimiento pero no lo pudimos resolver. 
 * ¿Algo impide que realicemos la tarea? Se detectan trabas a la hora de implementar los querys de filtrado. Referenciamos sobre modelos anteriores pero no logramos que funcione.  
 
