@@ -52,4 +52,4 @@ Mantuvimos las buenas practicas de trabajo grupales con respecto al re-diseño d
 ### A mejorar ###
 Horas de dedicación al proyecto. Compromiso en puntos que deben resolverse urgente. 
 ### Problemas ###
-Se retrasa la finalización de las ISSUES: ISSUE #1, ISSUE #2 e ISSUE #3.
+Se retrasa la finalización de las ISSUES: ISSUE #1, ISSUE #2, ISSUE #3 e ISSUE #49. 
