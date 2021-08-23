@@ -36,11 +36,11 @@ Jueves 12:
 
 Martes 17: 
 * ¿Qué hicimos? Intentamos filtrar tipos de Mantenimiento segun el Motor/Compresor en Repositorio Mantenimiento pero no lo pudimos resolver.
-* ¿Qué vamos a hacer en los próximos días? En Motor y Compresor modificar la vista de ordenes e intentar resolver el punto anterior.
+* ¿Qué vamos a hacer en los próximos días? En Motor y Compresor modificar la vista de ordenes e intentar resolver el punto anterior. Cambiar llave primaria y titulo de Carga Diaria.
 * ¿Algo impide que realicemos la tarea? Si, no podemos resolver las querys.
 
 Jueves 19: 
-* ¿Qué hicimos? Se modifican las vistas de ordenes dentro de Motor y Comrpesor. Agregado de Metodo para retornar al punto anterior luego de cargar una orden. Refactor de Carga Diaria para una vista mas precisa del Layout. 
+* ¿Qué hicimos? Se modifican las vistas de ordenes dentro de Motor y Comrpesor. Agregado de Metodo para retornar al punto anterior luego de cargar una orden. Refactor de Carga Diaria para una vista mas precisa del Layout. Cambio de llave primaria y titulo de Carga Diaria.
 * ¿Qué vamos a hacer en los próximos días? Intentamos filtrar tipos de Mantenimiento segun el Motor/Compresor en Repositorio Mantenimiento pero no lo pudimos resolver. 
 * ¿Algo impide que realicemos la tarea? Se detectan trabas a la hora de implementar los querys de filtrado. Referenciamos sobre modelos anteriores pero no logramos que funcione.  
 
