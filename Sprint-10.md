@@ -18,9 +18,9 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 ## Scrums diarios ##
 
 Jueves 26: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea?
+* ¿Qué hicimos? Se modificaron variables de clase de Carga Diaria y layout agregando a la vista el Equipo al que pertenece.
+* ¿Qué vamos a hacer en los próximos días? Modificar clases implicadas en la carga y muestra de Cargas Diarias en clase Equipo y layout.
+* ¿Algo impide que realicemos la tarea? No.
 
 Martes 31: 
 * ¿Qué hicimos? 
