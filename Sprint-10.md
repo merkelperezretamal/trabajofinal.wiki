@@ -7,15 +7,15 @@ Finalización del sprint: 03/09/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Milestone (Sprint 10) ## 
+> Implementación de Shiro
 * ISSUE #1: Alta Usuario
 * ISSUE #2: Baja Usuario
 * ISSUE #3: Modificación Usuario
+> Mejoras en el código
 * ISSUE #49: Técnica Mantenimiento
 > Filtrar tipos de Mantenimiento según el Motor en Repositorio de Mantenimiento.
 * ISSUE #50: Técnica Carga Diaria
 > Resolver conflictos del layout (muestra de cargas diarias en Equipo y muestra de valores en CargaDiaria).
-> Implementación de Shiro
-> Mejoras en el código
 
 ## Scrums diarios ##
 
