@@ -1,4 +1,4 @@
-Reunión de planificación día: 05/09/2021, 20hs
+Reunión de planificación día: 06/09/2021, 20hs
 
 Inicio del sprint: 07/09/2021
 
@@ -7,6 +7,7 @@ Finalización del sprint: 17/09/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Milestone (Sprint 11) ## 
+Buscar Equipo por Planta (Intentar buscar también por denominación)
 
 ## Scrums diarios ##
 
@@ -25,7 +26,7 @@ Jueves 16:
 * ¿Qué vamos a hacer en los próximos días? 
 * ¿Algo impide que realicemos la tarea? 
 
-## Revision ##
+## Revisión ##
 ## Retrospectiva ##
 ### Bien ###
 ### A mejorar ###
