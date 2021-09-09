@@ -9,16 +9,18 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 ## Milestone (Sprint 11) ## 
 * ISSUE #54: Buscar Planta por nombre.
 * ISSUE #55: Buscar Equipo por Planta.
+* ISSUE #15: Buscar Equipo por denominacion.
+* ISSUE #25: Buscar Motor por tipo de modelo.
 
 ## Scrums diarios ##
 
 Jueves 9: 
 * ¿Qué hicimos? Metodo findByName en PlantaRepositorio, metodo findByPlanta en EquipoRepositorio.
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué vamos a hacer en los próximos días? Metodo findByDenominacion en EquipoRepositorio, metodo findByTipo en MotorRepositorio.
+* ¿Algo impide que realicemos la tarea? No.
 
 Martes 14: 
-* ¿Qué hicimos? 
+* ¿Qué hicimos? Metodo findByDenominacion en EquipoRepositorio, metodo findByTipo en MotorRepositorio.
 * ¿Qué vamos a hacer en los próximos días? 
 * ¿Algo impide que realicemos la tarea? 
 
