@@ -11,6 +11,10 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * ISSUE #55: Buscar Equipo por Planta.
 * ISSUE #15: Buscar Equipo por denominacion.
 * ISSUE #25: Buscar Motor por tipo de modelo.
+* ISSUE #53: Técnica Orden
+> Filtrar tipos de Mantenimiento según el Motor/Compresor en Orden y Repositorio de Mantenimiento.
+* ISSUE #50: Técnica Carga Diaria
+> Resolver conflictos del layout (muestra de cargas diarias en Equipo y muestra de valores en CargaDiaria).
 
 ## Scrums diarios ##
 
@@ -21,13 +25,13 @@ Jueves 9:
 
 Martes 14: 
 * ¿Qué hicimos? Metodo findByDenominacion en EquipoRepositorio, metodo findByTipo en MotorRepositorio.
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué vamos a hacer en los próximos días? Resolver conflicto de Equipo en su variable Carga Diaria.
+* ¿Algo impide que realicemos la tarea? No.
 
 Jueves 16: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Resolvimos el conflicto de Carga Diaria/Equipo.
+* ¿Qué vamos a hacer en los próximos días? Filtrar tipos de Mantenimiento en el select de Orde.
+* ¿Algo impide que realicemos la tarea? No.
 
 ## Revisión ##
 
