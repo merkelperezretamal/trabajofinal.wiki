@@ -30,7 +30,7 @@ Martes 14:
 
 Jueves 16: 
 * ¿Qué hicimos? Resolvimos el conflicto de Carga Diaria/Equipo.
-* ¿Qué vamos a hacer en los próximos días? Filtrar tipos de Mantenimiento en el select de Orde.
+* ¿Qué vamos a hacer en los próximos días? Filtrar tipos de Mantenimiento en el select de Orden.
 * ¿Algo impide que realicemos la tarea? No.
 
 ## Revisión ##
