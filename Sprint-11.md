@@ -29,14 +29,16 @@ Martes 14:
 * ¿Algo impide que realicemos la tarea? No.
 
 Jueves 16: 
-* ¿Qué hicimos? Resolvimos el conflicto de Carga Diaria/Equipo.
-* ¿Qué vamos a hacer en los próximos días? Filtrar tipos de Mantenimiento en el select de Orden.
-* ¿Algo impide que realicemos la tarea? No.
+* ¿Qué hicimos? Resolvimos el conflicto de Carga Diaria/Equipo. 
+* ¿Qué vamos a hacer en los próximos días? Filtro para tipos de Mantenimiento en el select de Orden.
+* ¿Algo impide que realicemos la tarea? No. 
 
 ## Revisión ##
-
+Implementacion de busquedas necesarias a traves de metodos FindBy. Issues Técnicas #50 y #53.
 ## Retrospectiva ##
 ### Bien ###
+Se pudo cumplir con la planificación dentro de los tiempos estimados.
 ### A mejorar ###
+No se registraron posibles mejoras en este Sprint. 
 ### Problemas ###
-
+No se registraron problemas en este Sprint. 
