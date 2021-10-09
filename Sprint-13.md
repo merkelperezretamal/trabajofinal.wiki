@@ -1,4 +1,4 @@
-Reunión de planificación día: 20/09/2021, 20hs
+Reunión de planificación día: 09/10/2021, 20hs
 
 Inicio del sprint: 04/10/2021
 
