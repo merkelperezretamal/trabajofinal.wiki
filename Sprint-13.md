@@ -20,7 +20,7 @@ Jueves 7:
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 12: 
-* ¿Qué hicimos? .
+* ¿Qué hicimos? Asignamos una nueva restricción a la creacion de los equipos: cuando se intenta crear un nuevo equipo con un nombre ya usado no lo crea y te redirige al equipo con ese nombre que querías usar.
 * ¿Qué vamos a hacer en los próximos días? .
 * ¿Algo impide que realicemos la tarea? .
 
