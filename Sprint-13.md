@@ -10,7 +10,8 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * ISSUE #48: 
 > Restricciones en creacion de Plantas.
 > Restricciones en creacion de Equipos.
-* ISSUE #53: Dentro de la vista de una Orden agregar el listado de las Tareas realizadas en el Mantenimiento.
+* ISSUE #56:
+> Configuracion y creacion de reportes de Equipos y Cargas diarias.
 
 ## Scrums diarios ##
 
@@ -21,13 +22,13 @@ Jueves 7:
 
 Martes 12: 
 * ¿Qué hicimos? Asignamos una nueva restricción a la creacion de los equipos: cuando se intenta crear un nuevo equipo con un nombre ya usado no lo crea y te redirige al equipo con ese nombre que querías usar.
-* ¿Qué vamos a hacer en los próximos días? .
-* ¿Algo impide que realicemos la tarea? .
+* ¿Qué vamos a hacer en los próximos días? Crear reporte de Equipos.
+* ¿Algo impide que realicemos la tarea? No.
 
 Jueves 14: 
-* ¿Qué hicimos? . 
-* ¿Qué vamos a hacer en los próximos días? .
-* ¿Algo impide que realicemos la tarea? . 
+* ¿Qué hicimos? Creamos el reporte de equipos. 
+* ¿Qué vamos a hacer en los próximos días? Crear el reporte de Cargas Diarias.
+* ¿Algo impide que realicemos la tarea? No. 
 
 ## Revisión ##
 
