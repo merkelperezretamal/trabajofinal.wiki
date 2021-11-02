@@ -31,7 +31,7 @@ Jueves 28:
 
 
 ## Revisión ##
-Avanzamos en la configuración de vistas de la App Mobile. Finalizamos la funcionalidad de Reportes PDF.
+Avanzamos en la configuración de vistas de la App Mobile. Finalizamos la funcionalidad de los Reportes de equipos y cargas diarias PDF.
 ## Retrospectiva ##
 ### Bien ###
 Cumplimos con la planificación dentro de los tiempos estimados y  con gran parte de las issues definidas para este Sprint.
