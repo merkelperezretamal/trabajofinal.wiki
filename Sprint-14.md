@@ -20,14 +20,14 @@ Jueves 21:
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 26: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Estructura para la aplicación Mobile - Implementacion de Vistas.
+* ¿Qué vamos a hacer en los próximos días? Métodos de muestro y carga en Ionic.
+* ¿Algo impide que realicemos la tarea?. Problemas con JasperReport al leer un reporte.
 
 Jueves 28: 
-* ¿Qué hicimos? 
-* ¿Qué vamos a hacer en los próximos días? 
-* ¿Algo impide que realicemos la tarea? 
+* ¿Qué hicimos? Resolucion para las fallas en reportes. 
+* ¿Qué vamos a hacer en los próximos días? Probar las peticiones en entorno local con Postman - Setear los parámetros
+* ¿Algo impide que realicemos la tarea? No. 
 
 ## Revisión ##
 
