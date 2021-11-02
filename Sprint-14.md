@@ -38,6 +38,6 @@ Cumplimos con la planificación dentro de los tiempos estimados y  con gran part
 ### A mejorar ###
 Se debe profundizar a la hora de investigar los temas a aplicar.
 ### Problemas ###
-Nos encontramos con un problema en una dependencia, la cual no inyectaba otra dependencia que necesitaba para poder ejecutarse.
-Se resolvió instalando la misma manualmente dentro de su correspondiente repositorio.  
+Nos encontramos con un problema en una dependencia, la cual no inyectaba otra dependencia necesaria para su ejecucion.
+Se resolvió instalando la misma manualmente, dentro de su correspondiente repositorio.  
 
