@@ -20,7 +20,7 @@ Jueves 21:
 * ¿Algo impide que realicemos la tarea? No.
 
 Martes 26: 
-* ¿Qué hicimos? Estructura para la aplicación Mobile - Implementacion de Vistas.
+* ¿Qué hicimos? Refactor en estructura para la aplicación Mobile - Implementacion de Vistas.
 * ¿Qué vamos a hacer en los próximos días? Métodos de muestro y carga en Ionic.
 * ¿Algo impide que realicemos la tarea?. Problemas con JasperReport al leer un reporte.
 
@@ -29,11 +29,15 @@ Jueves 28:
 * ¿Qué vamos a hacer en los próximos días? Probar las peticiones en entorno local con Postman - Setear los parámetros
 * ¿Algo impide que realicemos la tarea? No. 
 
-## Revisión ##
 
+## Revisión ##
+Avanzamos en la configuración de vistas de la App Mobile. Finalizamos la funcionalidad de Reportes PDF.
 ## Retrospectiva ##
 ### Bien ###
-
+Cumplimos con la planificación dentro de los tiempos estimados y  con gran parte de las issues definidas para este Sprint.
 ### A mejorar ###
-
+Se debe profundizar a la hora de investigar los temas a aplicar.
 ### Problemas ###
+Nos encontramos con un problema en una dependencia, la cual no inyectaba otra dependencia que necesitaba para poder ejecutarse.
+Se resolvió instalando la misma manualmente dentro de su correspondiente repositorio.  
+
