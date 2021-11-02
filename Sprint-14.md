@@ -26,7 +26,7 @@ Martes 26:
 
 Jueves 28: 
 * ¿Qué hicimos? Resolucion para las fallas en reportes. 
-* ¿Qué vamos a hacer en los próximos días? Probar las peticiones en entorno local con Postman - Setear los parámetros
+* ¿Qué vamos a hacer en los próximos días? Probar las peticiones en entorno local con Postman - Setear los parámetros - Definir el reporte Orden (Layout / funcionalidad)
 * ¿Algo impide que realicemos la tarea? No. 
 
 
