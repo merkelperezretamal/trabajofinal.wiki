@@ -1,0 +1,1 @@
+![SECCO](https://ii.ct-stc.com/5/logos/empresas/2017/09/06/industrias-juan-f-secco-481438C377F7BE8A193020thumbnail.png)
