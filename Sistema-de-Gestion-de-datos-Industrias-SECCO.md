@@ -1,1 +1,1 @@
-![SECCO](https://ii.ct-stc.com/5/logos/empresas/2017/09/06/industrias-juan-f-secco-481438C377F7BE8A193020thumbnail.png)
+![SECCO](https://ageera.com.ar/wp-content/uploads/2018/08/secco1-300x68.jpg)
