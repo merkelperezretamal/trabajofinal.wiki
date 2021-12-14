@@ -31,10 +31,11 @@ Jueves 14:
 * ¿Algo impide que realicemos la tarea? No. 
 
 ## Revisión ##
-
+Se trabajo con la implementación de Apache Shiro para la App Mobile. También se continuo mejorando las vistas de la misma y configuraciones con respecto a la base de datos.
 ## Retrospectiva ##
 ### Bien ###
-
+Mantuvimos contacto permante, resolvimos conflictos que se fueron presentando respoecto de la conexion de las apps y las cargas diarias
 ### A mejorar ###
-
+Detalles visuales que deslucen la aplicacion web y la mobile
 ### Problemas ###
+No se presentaron problemas mayores en este sprint
