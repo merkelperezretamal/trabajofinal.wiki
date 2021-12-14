@@ -36,6 +36,6 @@ Se trabajo con la implementación de Apache Shiro para la App Mobile. También s
 ### Bien ###
 Mantuvimos contacto permante, resolvimos conflictos que se fueron presentando respoecto de la conexion de las apps y las cargas diarias
 ### A mejorar ###
-Detalles visuales que deslucen la aplicacion web y la mobile
+Detalles visuales tanta para la app web como para mobile
 ### Problemas ###
 No se presentaron problemas mayores en este sprint
