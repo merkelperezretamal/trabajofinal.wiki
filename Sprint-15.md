@@ -37,6 +37,6 @@ Se trabajo alojando tanto la Web como la App Mobile en diferentes servicios como
 ### Bien ###
 Cumplimos con las issues propuestas para este sprint, mantuvimos constante comunicacion y finalizamos el proyecto en terminos generales
 ### A mejorar ###
-Detalles esteticos que si bien no resultan un inconveniente, deslucen las apps
+Detalles esteticos
 ### Problemas ###
 No se presentaron problemas en este sprint
